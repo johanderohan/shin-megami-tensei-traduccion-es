@@ -14,7 +14,7 @@ japonesa para aplicarlo.
 
 ## Estado
 
-Última versión: **[v1.0](../../releases/tag/v1.0)**.
+Última versión: **[v1.1](../../releases/tag/v1.1)**.
 
 | Parte | Estado |
 |---|---|
@@ -53,8 +53,13 @@ Se ha jugado en emulador desde una partida nueva. Se han comprobado:
   suspender y reanudar desde la versión traducida.
 - El vídeo de la introducción con su rótulo.
 
-El texto de todo el juego se ha comprobado automáticamente: controles, anchura de línea y
-caracteres. La imagen construida se ha contrastado mensaje a mensaje con el texto traducido. El
+El cuelgue de la v1.0 se reprodujo en emulador con una copia de prueba que muestra esos
+mensajes en otra ventana; con ella se midió el límite de líneas. La escena real del sacrificio no
+se ha vuelto a jugar: la corrección se apoya en que ningún mensaje ocupa ya más líneas que el
+original.
+
+El texto de todo el juego se ha comprobado automáticamente: controles, anchura de línea, líneas
+por ventana y caracteres. La imagen construida se ha contrastado mensaje a mensaje con el texto traducido. El
 parche se ha aplicado sobre el BIN japonés original y el resultado se ha comparado byte a byte con
 la imagen probada.
 
@@ -89,8 +94,8 @@ sin revisores humanos independientes. Si encuentras un error, abre una incidenci
 4. Aplica el parche con una de estas herramientas:
    - **Windows**: [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher/releases)
    - **Linux / macOS**: `xdelta3 -d -s "Shin Megami Tensei (Japan).bin" parche.xdelta "Shin Megami Tensei (ES).bin"`
-5. Comprueba que el BIN resultante mide 134.061.648 bytes y tiene el MD5
-   **`0b49fa387aae7c302154b7d17b2b3283`** (v1.0). Es algo más grande que el original: es normal.
+5. Comprueba que el BIN resultante mide 134.056.944 bytes y tiene el MD5
+   **`2b03c4c73d7638024afbee92253c06d6`** (v1.1). Es algo más grande que el original: es normal.
 6. Crea un CUE para el nuevo BIN, por ejemplo `Shin Megami Tensei (ES).cue`:
 
    ```
@@ -102,6 +107,23 @@ sin revisores humanos independientes. Si encuentras un error, abre una incidenci
 7. Carga el CUE en tu emulador y empieza una partida nueva.
 
 Aplica cada versión sobre el **BIN japonés original**, no sobre una copia ya traducida.
+
+## Cambios
+
+### v1.1 (14-10-2026)
+
+- **Corrige el cuelgue del sueño del sacrificio**: el juego se congelaba cuando la chica rescatada
+  dice que aún falta para que os encontréis. La ventana de diálogo tiene un número de líneas
+  limitado y algunos mensajes en castellano ocupaban más que el japonés. Se han ajustado los
+  218 mensajes que se pasaban (sobre todo del guion y de la conversación con demonios) para que
+  no superen nunca las líneas del original, y la construcción del parche ahora lo comprueba.
+- **Pantalla de equipar**: los rótulos (Ataq, Prec, Def., Esq., Pod.mág., Ef.mág.…) tienen ya el
+  ancho del original y los números de la comparación no se montan sobre las letras. Los mismos
+  rótulos en las tiendas.
+
+### v1.0 (27-09-2026)
+
+- Primera publicación.
 
 ## Aviso
 
