@@ -14,7 +14,7 @@ japonesa para aplicarlo.
 
 ## Estado
 
-Última versión: **[v1.1](../../releases/tag/v1.1)**.
+Última versión: **[v1.2](../../releases/tag/v1.2)**.
 
 | Parte | Estado |
 |---|---|
@@ -23,7 +23,7 @@ japonesa para aplicarlo.
 | Tiendas, bares, iglesias y hospital | Traducidos |
 | Combate, menús, ayudas, estado y tarjeta de memoria | Traducidos |
 | Demonios, razas, objetos, magias y lugares | Traducidos (glosario de 823 nombres) |
-| Pantalla de nombre | Rótulos en castellano; letras, hiragana y katakana como el original |
+| Pantalla de nombre | Mayúsculas, minúsculas, hiragana y katakana |
 | Vídeos (rótulo de la introducción y fin de partida) | Texto en castellano |
 | Caracteres españoles | **á é í ó ú ü ñ Á É Í Ó Ú Ü Ñ ¡ ¿ « »** |
 | Revisión durante una partida | Parcial (ver abajo) |
@@ -40,7 +40,7 @@ Se quedan como en el original:
   («NEW GAME», «COMP», «SUMMON», «STATUS», las fases de la luna…).
 - Los menús y opciones que el original ya escribe en inglés (MESSAGE SPEED, AUTO BATTLE…) y los
   estados alterados (POISON, PALYZE, STONE…).
-- En la pantalla de nombre, los nombres escritos con letras latinas se ven con la fuente ancha
+- En la pantalla de nombre, los nombres escritos en mayúsculas latinas se ven con la fuente ancha
   del original.
 
 ### Comprobaciones y trabajo pendiente
@@ -94,8 +94,8 @@ sin revisores humanos independientes. Si encuentras un error, abre una incidenci
 4. Aplica el parche con una de estas herramientas:
    - **Windows**: [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher/releases)
    - **Linux / macOS**: `xdelta3 -d -s "Shin Megami Tensei (Japan).bin" parche.xdelta "Shin Megami Tensei (ES).bin"`
-5. Comprueba que el BIN resultante mide 134.056.944 bytes y tiene el MD5
-   **`2b03c4c73d7638024afbee92253c06d6`** (v1.1). Es algo más grande que el original: es normal.
+5. Comprueba que el BIN resultante mide 134.059.296 bytes y tiene el MD5
+   **`abe362856f550726bae49c2074ace88b`** (v1.2). Es algo más grande que el original: es normal.
 6. Crea un CUE para el nuevo BIN, por ejemplo `Shin Megami Tensei (ES).cue`:
 
    ```
@@ -109,6 +109,12 @@ sin revisores humanos independientes. Si encuentras un error, abre una incidenci
 Aplica cada versión sobre el **BIN japonés original**, no sobre una copia ya traducida.
 
 ## Cambios
+
+### v1.2
+
+Añade las 26 minúsculas a la pantalla de nombres. Pulsa L1 desde la primera página o R1 desde «Letras». Las cinco páginas originales siguen disponibles.
+
+Se ha probado la carga de una partida anterior y la reanudación de una partida suspendida con nombre mixto en Beetle PSX. Conserva una copia de la tarjeta y evita volver a versiones anteriores con nombres nuevos, porque carecen de esos glifos. No se ha probado en consola.
 
 ### v1.1 (14-10-2026)
 
