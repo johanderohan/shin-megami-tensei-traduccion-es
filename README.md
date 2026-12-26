@@ -14,7 +14,7 @@ japonesa para aplicarlo.
 
 ## Estado
 
-Última versión: **[v1.2](../../releases/tag/v1.2)**.
+Última versión: **[v1.3](../../releases/tag/v1.3)**.
 
 | Parte | Estado |
 |---|---|
@@ -36,10 +36,8 @@ Detalles técnicos:
 
 Se quedan como en el original:
 
-- El logotipo y los rótulos gráficos en inglés que forman parte de la imagen del juego
-  («NEW GAME», «COMP», «SUMMON», «STATUS», las fases de la luna…).
-- Los menús y opciones que el original ya escribe en inglés (MESSAGE SPEED, AUTO BATTLE…) y los
-  estados alterados (POISON, PALYZE, STONE…).
+- El logotipo y algunos rótulos, como NEW GAME, COMP y SUMMON.
+- Algunas opciones (MESSAGE SPEED, AUTO BATTLE…) y los estados alterados (POISON, PALYZE, STONE…).
 - En la pantalla de nombre, los nombres escritos en mayúsculas latinas se ven con la fuente ancha
   del original.
 
@@ -95,7 +93,7 @@ sin revisores humanos independientes. Si encuentras un error, abre una incidenci
    - **Windows**: [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher/releases)
    - **Linux / macOS**: `xdelta3 -d -s "Shin Megami Tensei (Japan).bin" parche.xdelta "Shin Megami Tensei (ES).bin"`
 5. Comprueba que el BIN resultante mide 134.059.296 bytes y tiene el MD5
-   **`abe362856f550726bae49c2074ace88b`** (v1.2). Es algo más grande que el original: es normal.
+   **`5e47f1f101b287978e194f9daebd9cc2`** (v1.3). Es algo más grande que el original: es normal.
 6. Crea un CUE para el nuevo BIN, por ejemplo `Shin Megami Tensei (ES).cue`:
 
    ```
@@ -109,6 +107,15 @@ sin revisores humanos independientes. Si encuentras un error, abre una incidenci
 Aplica cada versión sobre el **BIN japonés original**, no sobre una copia ya traducida.
 
 ## Cambios
+
+### v1.3
+
+- La confirmación de nombres muestra «Sí» y «No». Se ha revisado la pregunta sobre los compañeros.
+- Se han traducido los menús principales, las opciones de objetos y los rótulos de guardado y carga.
+- La exploración muestra las fases lunares en castellano, PV y PM, «Libre» y «Hablar». Se han adaptado los letreros de salida y de la tienda de supervivencia.
+- El combate usa «Luchar», «Hablar» y «Huir».
+
+En Beetle PSX se ha cargado una partida anterior y se ha suspendido y reanudado la partida. Los comandos de combate, el título «Guardar» y el letrero «SUPERVIV.» se comprobaron en pruebas dirigidas. Queda verlos en sus escenas habituales. Aún hay algunos rótulos en inglés.
 
 ### v1.2
 
